@@ -7,20 +7,16 @@
 <p align="center"><a href="https://github.com/kackker/EduPdfCraft-downloads/releases"><strong>ดูรุ่นที่เผยแพร่และไฟล์ดาวน์โหลด</strong></a> · <a href="https://eduinthai.com/">เว็บไซต์ผู้พัฒนา</a> · <a href="https://www.facebook.com/eduinthaicom/">Facebook</a></p>
 
 > [!IMPORTANT]
-> **รุ่นทดสอบ Windows x64 ล่าสุด** [EduPdf 0.22.1-test.2](https://github.com/kackker/EduPdfCraft-downloads/releases/tag/v0.22.1-test.2) มี MSI และ SHA256SUMS.txt ให้ดาวน์โหลด รุ่นนี้ไม่มีลายเซ็น Authenticode และยังไม่ได้ทดสอบติดตั้งหรืออัปเกรดบนเครื่องจริง โปรดตรวจไฟล์ก่อนตัดสินใจติดตั้ง
+> **รุ่นทดสอบ Windows x64 ล่าสุด** [EduPdf 0.22.1-test.3](https://github.com/kackker/EduPdfCraft-downloads/releases/tag/v0.22.1-test.3) มี MSI และ SHA256SUMS.txt ให้ดาวน์โหลด รุ่นนี้ไม่มีลายเซ็น Authenticode และยังไม่ได้ยืนยันการติดตั้งหรืออัปเกรดเคียง ArtCraft บนเครื่องจริง โปรดตรวจไฟล์ก่อนตัดสินใจติดตั้ง
 
 | รายการ | ค่า |
 | --- | --- |
 | ไฟล์ | `EduPdf-0.22.1-windows-x64.msi` |
-| ขนาด | 114,278,400 bytes |
-| SHA-256 | `efb149e3ff0657f630acb6d35753889b93f0de3d127e95f9e7b323b9333fdbbc` |
+| ขนาด | 114,282,496 bytes |
+| SHA-256 | `81923836fb20d5dc92170d7cf8009fd93de1664157033f905c22bc6ef85bc3ac` |
 | ช่องอัปเดต | รุ่นทดสอบ ยังไม่เสนอเป็นรุ่นเสถียร |
 
-ผ่านการทดสอบข้อความไทย 29/29 การบันทึกเปิดใหม่และพิมพ์ Bold Italic 1/1 ไอคอนและผลตรวจอัปเดตอย่างละ 1/1 และนโยบาย MSI 24/24 ตรวจหน้า About ของแอปจริงแล้ว ฟอนต์ทดแทนเป็น Sarabun OFL ยังไม่ใช่ TH Sarabun New ต้นฉบับ แก้ catalog ภาษาไทยสี่แถวและเปิดแอปจริงโดยไม่พบ unknown escape กล่องผลอัปเดตผ่าน unit test และยังรอการยืนยันจากการกดเมนูจริง
-
-
-> [!WARNING]
-> รุ่นทดสอบ 0.22.1-test.2 มีปัญหาเรียกคำสั่งตรวจอัปเดตจากเมนูหรือช่องค้นหา ทีมพัฒนาพบสาเหตุและกำลังตรวจรุ่นแก้ไข โปรดตรวจ Releases โดยตรงเพื่อดูไฟล์ที่เผยแพร่จริง
+ผ่านการทดสอบข้อความไทย 29/29 การบันทึกเปิดใหม่และพิมพ์ Bold Italic 1/1 ไอคอน ผลตรวจอัปเดต และการเสนอรุ่นใหม่ผ่าน regression รวมถึงนโยบาย MSI 24/24 ตรวจหน้า About และกล่องผลตรวจอัปเดตของแอปจริงแล้ว เมื่อไม่มีรุ่นเสถียรกล่องแจ้งตามสถานะจริง ฟอนต์ที่ฝังเป็น Sarabun OFL ยังไม่ใช่ TH Sarabun New ต้นฉบับ การเปิดผลค้นหาด้วย Enter ผ่านเครื่องมือทดสอบยังไม่ยืนยัน
 
 ## EduPdf ช่วยงานอะไรได้บ้าง
 
@@ -48,7 +44,7 @@ PDF ที่เป็นภาพสแกน ฟอนต์ฝังไม่
 ## ดาวน์โหลดและตรวจสอบไฟล์
 
 1. เปิด [หน้า Releases](https://github.com/kackker/EduPdfCraft-downloads/releases) แล้วเลือกรุ่นที่เผยแพร่
-2. สำหรับรุ่นทดสอบ เปิด [Release 0.22.1-test.2](https://github.com/kackker/EduPdfCraft-downloads/releases/tag/v0.22.1-test.2) แล้วดาวน์โหลด MSI และ SHA256SUMS.txt
+2. สำหรับรุ่นทดสอบ เปิด [Release 0.22.1-test.3](https://github.com/kackker/EduPdfCraft-downloads/releases/tag/v0.22.1-test.3) แล้วดาวน์โหลด MSI และ SHA256SUMS.txt
 3. ดาวน์โหลดไฟล์ชื่อรูปแบบ `EduPdf-<version>-windows-x64.msi` จากรายการ Assets เมื่อมีไฟล์จริง
 4. อ่านบันทึกประจำรุ่นและดาวน์โหลดค่า SHA-256 ที่แนบมาหากมี
 5. เปิด PowerShell ในโฟลเดอร์ที่ดาวน์โหลด แล้วคำนวณค่าไฟล์ด้วยคำสั่งด้านล่าง โดยแทนชื่อไฟล์ให้ตรงกับที่ได้รับ
